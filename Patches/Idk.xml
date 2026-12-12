@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_Blood-RedHelmet"]/statBases</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Apparel_Blood-RedHelmet"]</xpath>
+      <value><statBases /></value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_Blood-RedHelmet"]/statBases/Insulation_Cold</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="Apparel_Blood-RedHelmet"]/statBases/Insulation_Cold</xpath>
+      <value><Insulation_Cold>25</Insulation_Cold></value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Apparel_Blood-RedHelmet"]/statBases</xpath>
+      <value><Insulation_Cold>25</Insulation_Cold></value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_Blood-RedHelmet"]/statBases/Insulation_Heat</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="Apparel_Blood-RedHelmet"]/statBases/Insulation_Heat</xpath>
+      <value><Insulation_Heat>25</Insulation_Heat></value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Apparel_Blood-RedHelmet"]/statBases</xpath>
+      <value><Insulation_Heat>25</Insulation_Heat></value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_SyndicateMedicHelmet"]/statBases</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Apparel_SyndicateMedicHelmet"]</xpath>
+      <value><statBases /></value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_SyndicateMedicHelmet"]/statBases/Insulation_Cold</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="Apparel_SyndicateMedicHelmet"]/statBases/Insulation_Cold</xpath>
+      <value><Insulation_Cold>25</Insulation_Cold></value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Apparel_SyndicateMedicHelmet"]/statBases</xpath>
+      <value><Insulation_Cold>25</Insulation_Cold></value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_SyndicateMedicHelmet"]/statBases/Insulation_Heat</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="Apparel_SyndicateMedicHelmet"]/statBases/Insulation_Heat</xpath>
+      <value><Insulation_Heat>25</Insulation_Heat></value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Apparel_SyndicateMedicHelmet"]/statBases</xpath>
+      <value><Insulation_Heat>25</Insulation_Heat></value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_SyndicateEliteHelmet"]/statBases</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Apparel_SyndicateEliteHelmet"]</xpath>
+      <value><statBases /></value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_SyndicateEliteHelmet"]/statBases/Insulation_Cold</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="Apparel_SyndicateEliteHelmet"]/statBases/Insulation_Cold</xpath>
+      <value><Insulation_Cold>25</Insulation_Cold></value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Apparel_SyndicateEliteHelmet"]/statBases</xpath>
+      <value><Insulation_Cold>25</Insulation_Cold></value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_SyndicateEliteHelmet"]/statBases/Insulation_Heat</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="Apparel_SyndicateEliteHelmet"]/statBases/Insulation_Heat</xpath>
+      <value><Insulation_Heat>25</Insulation_Heat></value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Apparel_SyndicateEliteHelmet"]/statBases</xpath>
+      <value><Insulation_Heat>25</Insulation_Heat></value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_Blood-RedHardsuit"]/statBases</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Apparel_Blood-RedHardsuit"]</xpath>
+      <value><statBases /></value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_Blood-RedHardsuit"]/statBases/Insulation_Cold</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="Apparel_Blood-RedHardsuit"]/statBases/Insulation_Cold</xpath>
+      <value><Insulation_Cold>72</Insulation_Cold></value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Apparel_Blood-RedHardsuit"]/statBases</xpath>
+      <value><Insulation_Cold>72</Insulation_Cold></value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_Blood-RedHardsuit"]/statBases/Insulation_Heat</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="Apparel_Blood-RedHardsuit"]/statBases/Insulation_Heat</xpath>
+      <value><Insulation_Heat>72</Insulation_Heat></value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Apparel_Blood-RedHardsuit"]/statBases</xpath>
+      <value><Insulation_Heat>72</Insulation_Heat></value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_SyndicateMedicHardsuit"]/statBases</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Apparel_SyndicateMedicHardsuit"]</xpath>
+      <value><statBases /></value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_SyndicateMedicHardsuit"]/statBases/Insulation_Cold</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="Apparel_SyndicateMedicHardsuit"]/statBases/Insulation_Cold</xpath>
+      <value><Insulation_Cold>72</Insulation_Cold></value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Apparel_SyndicateMedicHardsuit"]/statBases</xpath>
+      <value><Insulation_Cold>72</Insulation_Cold></value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_SyndicateMedicHardsuit"]/statBases/Insulation_Heat</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="Apparel_SyndicateMedicHardsuit"]/statBases/Insulation_Heat</xpath>
+      <value><Insulation_Heat>72</Insulation_Heat></value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Apparel_SyndicateMedicHardsuit"]/statBases</xpath>
+      <value><Insulation_Heat>72</Insulation_Heat></value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_SyndicateEliteHardsuit"]/statBases</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Apparel_SyndicateEliteHardsuit"]</xpath>
+      <value><statBases /></value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_SyndicateEliteHardsuit"]/statBases/Insulation_Cold</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="Apparel_SyndicateEliteHardsuit"]/statBases/Insulation_Cold</xpath>
+      <value><Insulation_Cold>72</Insulation_Cold></value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Apparel_SyndicateEliteHardsuit"]/statBases</xpath>
+      <value><Insulation_Cold>72</Insulation_Cold></value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_SyndicateEliteHardsuit"]/statBases/Insulation_Heat</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="Apparel_SyndicateEliteHardsuit"]/statBases/Insulation_Heat</xpath>
+      <value><Insulation_Heat>72</Insulation_Heat></value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Apparel_SyndicateEliteHardsuit"]/statBases</xpath>
+      <value><Insulation_Heat>72</Insulation_Heat></value>
+    </nomatch>
+  </Operation>
+
+</Patch>

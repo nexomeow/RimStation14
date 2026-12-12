@@ -1,0 +1,521 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <PrefabDef>
+    <defName>RS_Nukies_Map</defName>
+    <size>(55,35)</size>
+    <things>
+      <HiddenConduit>
+        <rects>
+          <li>(30,3,40,3)</li>
+          <li>(30,4,30,10)</li>
+          <li>(40,4,54,4)</li>
+          <li>(40,5,40,16)</li>
+          <li>(54,5,54,11)</li>
+          <li>(31,10,33,10)</li>
+          <li>(33,11,33,15)</li>
+          <li>(41,11,53,11)</li>
+          <li>(32,15,32,21)</li>
+          <li>(34,15,39,15)</li>
+          <li>(46,15,54,15)</li>
+          <li>(39,16,39,25)</li>
+          <li>(41,16,46,16)</li>
+          <li>(54,16,54,25)</li>
+          <li>(46,17,46,20)</li>
+          <li>(40,20,45,20)</li>
+          <li>(47,20,47,25)</li>
+          <li>(28,21,31,21)</li>
+          <li>(45,21,45,25)</li>
+          <li>(28,22,28,25)</li>
+          <li>(31,22,31,25)</li>
+          <li>(29,25,30,25)</li>
+          <li>(32,25,32,26)</li>
+          <li>(38,25,38,26)</li>
+          <li>(40,25,44,25)</li>
+          <li>(48,25,53,25)</li>
+          <li>(33,26,37,26)</li>
+        </rects>
+      </HiddenConduit>
+      <WallLamp>
+        <position>(39, 0, 8)</position>
+        <relativeRotation>Clockwise</relativeRotation>
+      </WallLamp>
+      <WallLamp>
+        <position>(34, 0, 10)</position>
+        <relativeRotation>Counterclockwise</relativeRotation>
+      </WallLamp>
+      <WallLamp>
+        <rects>
+          <li>(49,10,49,10)</li>
+          <li>(41,24,41,24)</li>
+          <li>(34,25,34,25)</li>
+        </rects>
+      </WallLamp>
+      <WallLamp>
+        <rects>
+          <li>(34,16,34,16)</li>
+          <li>(51,16,51,16)</li>
+          <li>(43,17,43,17)</li>
+          <li>(29,22,29,22)</li>
+        </rects>
+        <relativeRotation>Opposite</relativeRotation>
+      </WallLamp>
+      <OxygenPump>
+        <rects>
+          <li>(45,10,45,10)</li>
+          <li>(35,14,35,14)</li>
+          <li>(43,19,43,19)</li>
+          <li>(29,24,29,24)</li>
+          <li>(43,24,43,24)</li>
+          <li>(51,24,51,24)</li>
+          <li>(36,25,36,25)</li>
+        </rects>
+      </OxygenPump>
+      <Building_KidOutfitStand>
+        <position>(43, 0, 19)</position>
+        <relativeRotation>Opposite</relativeRotation>
+        <stuff>Steel</stuff>
+      </Building_KidOutfitStand>
+      <Battery>
+        <positions>
+          <li>(41, 0, 5)</li>
+          <li>(43, 0, 5)</li>
+          <li>(45, 0, 5)</li>
+          <li>(47, 0, 5)</li>
+        </positions>
+        <relativeRotation>Clockwise</relativeRotation>
+      </Battery>
+      <TableMachining>
+        <position>(52, 0, 5)</position>
+        <relativeRotation>Opposite</relativeRotation>
+      </TableMachining>
+      <CommsConsole>
+        <position>(49, 0, 9)</position>
+        <relativeRotation>Counterclockwise</relativeRotation>
+      </CommsConsole>
+      <SD_GlassAirlockSyndicate>
+        <rects>
+          <li>(40,7,40,7)</li>
+          <li>(39,18,39,18)</li>
+          <li>(46,18,46,18)</li>
+          <li>(39,22,39,22)</li>
+          <li>(31,23,31,23)</li>
+        </rects>
+        <relativeRotation>Clockwise</relativeRotation>
+      </SD_GlassAirlockSyndicate>
+      <SD_GlassAirlockSyndicate>
+        <positions>
+          <li>(38, 0, 15)</li>
+          <li>(39, 0, 3)</li>
+          <li>(47, 0, 11)</li>
+          <li>(44, 0, 25)</li>
+        </positions>
+      </SD_GlassAirlockSyndicate>
+      <Table3x3c>
+        <position>(35, 0, 22)</position>
+        <stuff>WoodLog</stuff>
+        <quality>Normal</quality>
+      </Table3x3c>
+      <VacBarrier>
+        <position>(28, 0, 23)</position>
+        <relativeRotation>Clockwise</relativeRotation>
+      </VacBarrier>
+      <TableButcher>
+        <position>(33, 0, 17)</position>
+        <relativeRotation>Counterclockwise</relativeRotation>
+        <stuff>Steel</stuff>
+      </TableButcher>
+      <Dresser>
+        <positions>
+          <li>(48, 0, 21)</li>
+          <li>(48, 0, 23)</li>
+        </positions>
+        <relativeRotation>Counterclockwise</relativeRotation>
+        <stuff>Steel</stuff>
+        <quality>Normal</quality>
+      </Dresser>
+      <Fence>
+        <rects>
+          <li>(0,9,27,9)</li>
+          <li>(0,10,0,12)</li>
+          <li>(0,31,0,34)</li>
+          <li>(27,33,27,34)</li>
+          <li>(1,34,26,34)</li>
+        </rects>
+        <stuff>Steel</stuff>
+      </Fence>
+      <Heater>
+        <rects>
+          <li>(39,4,39,4)</li>
+          <li>(47,10,47,10)</li>
+          <li>(47,19,47,19)</li>
+          <li>(38,24,38,24)</li>
+          <li>(44,24,44,24)</li>
+        </rects>
+      </Heater>
+      <Building_OutfitStand>
+        <position>(42, 0, 19)</position>
+        <relativeRotation>Opposite</relativeRotation>
+        <stuff>Steel</stuff>
+      </Building_OutfitStand>
+      <DiningChair>
+        <rects>
+          <li>(34,20,34,20)</li>
+          <li>(36,20,36,20)</li>
+        </rects>
+        <stuff>WoodLog</stuff>
+        <quality>Normal</quality>
+      </DiningChair>
+      <DiningChair>
+        <position>(37, 0, 23)</position>
+        <relativeRotation>Counterclockwise</relativeRotation>
+        <stuff>WoodLog</stuff>
+        <quality>Normal</quality>
+      </DiningChair>
+      <DiningChair>
+        <position>(35, 0, 24)</position>
+        <relativeRotation>Opposite</relativeRotation>
+        <stuff>WoodLog</stuff>
+        <quality>Normal</quality>
+      </DiningChair>
+      <Bed>
+        <positions>
+          <li>(50, 0, 18)</li>
+          <li>(52, 0, 18)</li>
+          <li>(50, 0, 21)</li>
+          <li>(52, 0, 21)</li>
+          <li>(50, 0, 24)</li>
+          <li>(52, 0, 24)</li>
+        </positions>
+        <relativeRotation>Opposite</relativeRotation>
+        <stuff>Steel</stuff>
+        <quality>Normal</quality>
+      </Bed>
+      <Column>
+        <rects>
+          <li>(31,4,31,4)</li>
+          <li>(35,4,35,4)</li>
+          <li>(49,5,50,5)</li>
+          <li>(40,17,40,17)</li>
+          <li>(45,17,45,17)</li>
+          <li>(40,19,40,19)</li>
+          <li>(45,19,45,19)</li>
+          <li>(30,24,30,24)</li>
+          <li>(37,25,37,25)</li>
+        </rects>
+        <stuff>Steel</stuff>
+      </Column>
+      <OrbitalAncientFortifiedWall>
+        <rects>
+          <li>(30,3,38,3)</li>
+          <li>(40,3,40,3)</li>
+          <li>(30,4,30,10)</li>
+          <li>(40,4,54,4)</li>
+          <li>(40,5,40,6)</li>
+          <li>(54,5,54,11)</li>
+          <li>(40,8,40,16)</li>
+          <li>(31,10,35,10)</li>
+          <li>(33,11,33,15)</li>
+          <li>(41,11,46,11)</li>
+          <li>(48,11,53,11)</li>
+          <li>(46,15,46,17)</li>
+          <li>(37,13,37,15)</li>
+          <li>(32,15,32,21)</li>
+          <li>(34,15,36,15)</li>
+          <li>(39,15,39,17)</li>
+          <li>(47,15,54,15)</li>
+          <li>(41,16,45,16)</li>
+          <li>(54,16,54,25)</li>
+          <li>(39,19,39,21)</li>
+          <li>(46,19,46,20)</li>
+          <li>(40,20,45,20)</li>
+          <li>(47,20,47,25)</li>
+          <li>(28,21,31,21)</li>
+          <li>(45,21,45,25)</li>
+          <li>(28,22,28,22)</li>
+          <li>(31,22,31,22)</li>
+          <li>(39,23,39,25)</li>
+          <li>(28,24,28,25)</li>
+          <li>(31,24,31,25)</li>
+          <li>(29,25,30,25)</li>
+          <li>(32,25,32,26)</li>
+          <li>(38,25,38,26)</li>
+          <li>(40,25,43,25)</li>
+          <li>(48,25,53,25)</li>
+          <li>(33,26,37,26)</li>
+        </rects>
+      </OrbitalAncientFortifiedWall>
+      <GravAnchor>
+        <position>(51, 0, 8)</position>
+      </GravAnchor>
+      <OrbitalTradeBeacon>
+        <rects>
+          <li>(46,7,46,7)</li>
+          <li>(39,9,39,9)</li>
+        </rects>
+      </OrbitalTradeBeacon>
+      <HospitalBed>
+        <positions>
+          <li>(31, 0, 6)</li>
+          <li>(33, 0, 6)</li>
+          <li>(35, 0, 6)</li>
+          <li>(31, 0, 9)</li>
+          <li>(33, 0, 9)</li>
+          <li>(35, 0, 9)</li>
+        </positions>
+        <relativeRotation>Opposite</relativeRotation>
+        <stuff>Steel</stuff>
+        <quality>Normal</quality>
+      </HospitalBed>
+      <EndTable>
+        <rects>
+          <li>(51,18,51,18)</li>
+          <li>(53,18,53,18)</li>
+          <li>(51,21,51,21)</li>
+          <li>(53,21,53,21)</li>
+          <li>(51,24,51,24)</li>
+          <li>(53,24,53,24)</li>
+        </rects>
+        <relativeRotation>Opposite</relativeRotation>
+        <stuff>Steel</stuff>
+        <quality>Normal</quality>
+      </EndTable>
+      <Drape>
+        <position>(42, 0, 22)</position>
+        <relativeRotation>Clockwise</relativeRotation>
+        <stuff>Cloth</stuff>
+      </Drape>
+      <ElectricStove>
+        <position>(35, 0, 16)</position>
+        <relativeRotation>Opposite</relativeRotation>
+      </ElectricStove>
+      <DrugLab>
+        <position>(35, 0, 14)</position>
+        <stuff>Steel</stuff>
+      </DrugLab>
+      <Shelf>
+        <positions>
+          <li>(42, 0, 9)</li>
+          <li>(44, 0, 9)</li>
+          <li>(46, 0, 9)</li>
+          <li>(42, 0, 10)</li>
+          <li>(44, 0, 10)</li>
+          <li>(46, 0, 10)</li>
+          <li>(35, 0, 11)</li>
+          <li>(36, 0, 18)</li>
+        </positions>
+        <relativeRotation>Opposite</relativeRotation>
+        <stuff>Steel</stuff>
+      </Shelf>
+      <Shelf>
+        <positions>
+          <li>(39, 0, 11)</li>
+          <li>(39, 0, 13)</li>
+        </positions>
+        <relativeRotation>Counterclockwise</relativeRotation>
+        <stuff>Steel</stuff>
+      </Shelf>
+      <SolarGenerator>
+        <positions>
+          <li>(30, 0, 12)</li>
+          <li>(29, 0, 18)</li>
+          <li>(29, 0, 27)</li>
+        </positions>
+      </SolarGenerator>
+      <Couch>
+        <position>(38, 0, 19)</position>
+        <relativeRotation>Counterclockwise</relativeRotation>
+        <stuff>DevilstrandCloth</stuff>
+        <quality>Normal</quality>
+      </Couch>
+      <Couch>
+        <position>(34, 0, 25)</position>
+        <relativeRotation>Opposite</relativeRotation>
+        <stuff>DevilstrandCloth</stuff>
+        <quality>Normal</quality>
+      </Couch>
+    </things>
+    <terrain>
+      <OrbitalPlatform>
+        <rects>
+          <li>(30,3,40,10)</li>
+          <li>(41,4,54,11)</li>
+          <li>(0,9,27,12)</li>
+          <li>(33,11,40,25)</li>
+          <li>(23,13,27,34)</li>
+          <li>(32,15,32,26)</li>
+          <li>(46,15,54,20)</li>
+          <li>(41,16,45,25)</li>
+          <li>(28,21,31,25)</li>
+          <li>(47,21,54,25)</li>
+          <li>(33,26,38,26)</li>
+          <li>(0,31,22,34)</li>
+        </rects>
+      </OrbitalPlatform>
+      <Vacstone_Rough>
+        <rects>
+          <li>(38,0,38,2)</li>
+          <li>(40,0,42,2)</li>
+          <li>(35,1,36,2)</li>
+          <li>(39,1,39,2)</li>
+          <li>(43,1,44,3)</li>
+          <li>(34,2,34,2)</li>
+          <li>(37,2,37,2)</li>
+          <li>(29,3,29,20)</li>
+          <li>(41,3,42,3)</li>
+          <li>(28,4,28,20)</li>
+          <li>(27,6,27,8)</li>
+          <li>(26,7,26,8)</li>
+          <li>(24,8,25,8)</li>
+          <li>(30,11,32,14)</li>
+          <li>(41,12,47,14)</li>
+          <li>(48,13,48,14)</li>
+          <li>(49,14,50,14)</li>
+          <li>(30,15,31,20)</li>
+          <li>(41,15,45,15)</li>
+          <li>(46,21,46,28)</li>
+          <li>(28,26,31,31)</li>
+          <li>(39,26,45,28)</li>
+          <li>(47,26,48,26)</li>
+          <li>(32,27,34,27)</li>
+          <li>(38,27,38,27)</li>
+          <li>(47,27,47,28)</li>
+          <li>(32,28,33,29)</li>
+          <li>(40,29,45,29)</li>
+          <li>(28,32,30,33)</li>
+        </rects>
+      </Vacstone_Rough>
+      <Space>
+        <rects>
+          <li>(0,0,37,0)</li>
+          <li>(39,0,39,0)</li>
+          <li>(43,0,54,0)</li>
+          <li>(0,1,34,1)</li>
+          <li>(37,1,37,1)</li>
+          <li>(45,1,54,3)</li>
+          <li>(0,2,33,2)</li>
+          <li>(0,3,28,3)</li>
+          <li>(0,4,27,5)</li>
+          <li>(0,6,26,6)</li>
+          <li>(0,7,25,7)</li>
+          <li>(0,8,23,8)</li>
+          <li>(48,12,54,12)</li>
+          <li>(0,13,22,30)</li>
+          <li>(49,13,54,13)</li>
+          <li>(51,14,54,14)</li>
+          <li>(49,26,54,34)</li>
+          <li>(35,27,37,34)</li>
+          <li>(48,27,48,34)</li>
+          <li>(34,28,34,34)</li>
+          <li>(38,28,38,34)</li>
+          <li>(39,29,39,34)</li>
+          <li>(46,29,47,34)</li>
+          <li>(32,30,33,34)</li>
+          <li>(40,30,45,34)</li>
+          <li>(31,32,31,34)</li>
+          <li>(28,34,30,34)</li>
+        </rects>
+      </Space>
+      <SterileTile>
+        <rects>
+          <li>(31,4,35,9)</li>
+        </rects>
+      </SterileTile>
+      <ss14_cafeteria_tile_metal_floor>
+        <rects>
+          <li>(36,4,39,9)</li>
+          <li>(38,10,39,14)</li>
+        </rects>
+      </ss14_cafeteria_tile_metal_floor>
+      <ss14_dark_tile_metal_floor>
+        <rects>
+          <li>(41,5,53,10)</li>
+          <li>(40,7,40,7)</li>
+          <li>(38,15,38,15)</li>
+          <li>(39,18,46,18)</li>
+          <li>(39,22,39,22)</li>
+          <li>(28,23,28,23)</li>
+          <li>(31,23,31,23)</li>
+          <li>(39,3,39,3)</li>
+          <li>(47,11,47,11)</li>
+          <li>(44,25,44,25)</li>
+        </rects>
+      </ss14_dark_tile_metal_floor>
+      <ss14_laundry_tile_metal_floor>
+        <rects>
+          <li>(36,10,37,12)</li>
+          <li>(34,11,35,14)</li>
+          <li>(36,13,36,14)</li>
+        </rects>
+      </ss14_laundry_tile_metal_floor>
+      <WoodPlankFloor>
+        <rects>
+          <li>(33,16,36,18)</li>
+          <li>(47,16,48,16)</li>
+          <li>(53,16,53,24)</li>
+          <li>(47,17,47,19)</li>
+          <li>(50,17,52,18)</li>
+          <li>(48,19,48,21)</li>
+          <li>(50,20,52,21)</li>
+          <li>(50,23,52,24)</li>
+          <li>(48,24,48,24)</li>
+        </rects>
+      </WoodPlankFloor>
+      <ss14_bar_tile_metal_floor>
+        <rects>
+          <li>(37,16,38,24)</li>
+          <li>(33,19,36,25)</li>
+          <li>(32,22,32,24)</li>
+          <li>(37,25,37,25)</li>
+        </rects>
+      </ss14_bar_tile_metal_floor>
+      <CarpetSlate>
+        <rects>
+          <li>(49,16,52,16)</li>
+          <li>(48,17,49,18)</li>
+          <li>(49,19,52,19)</li>
+          <li>(49,20,49,24)</li>
+          <li>(48,22,48,23)</li>
+          <li>(50,22,52,22)</li>
+        </rects>
+      </CarpetSlate>
+      <CarpetGranite>
+        <rects>
+          <li>(40,17,45,17)</li>
+          <li>(40,19,45,19)</li>
+        </rects>
+      </CarpetGranite>
+      <ss14_white_tile_metal_floor>
+        <rects>
+          <li>(40,21,44,24)</li>
+        </rects>
+      </ss14_white_tile_metal_floor>
+      <ss14_steel_mono_tile_metal_floor>
+        <rects>
+          <li>(29,22,30,24)</li>
+        </rects>
+      </ss14_steel_mono_tile_metal_floor>
+    </terrain>
+    <modExtensions>
+      <li Class="VEF.Storyteller.PrefabExtension">
+        <roofs>
+          <li>
+            <def>RoofConstructed</def>
+            <rects>
+              <li>(30,3,40,10)</li>
+              <li>(41,4,54,11)</li>
+              <li>(33,11,40,25)</li>
+              <li>(32,15,32,26)</li>
+              <li>(46,15,54,20)</li>
+              <li>(41,16,45,25)</li>
+              <li>(28,21,31,25)</li>
+              <li>(47,21,54,25)</li>
+              <li>(33,26,38,26)</li>
+            </rects>
+          </li>
+        </roofs>
+      </li>
+    </modExtensions>
+  </PrefabDef>
+
+</Defs>

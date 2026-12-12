@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <RS_Uplink>Аплинк</RS_Uplink>
+  <RS_NoFactionAccess>Этот окраинный мир не имеет доступа к черному рынку Синдиката.\n\nP.S. Пересоздайте мир, если хотите играть с фракцией Синдиката и черным рынком.</RS_NoFactionAccess>
+  <RS_HostileFaction>Вы ничего не можете здесь приобрести, так как отношения вашей фракции с Синдикатом стали враждебными.</RS_HostileFaction>
+  <RS_NoTechAccess>У вас нет доступа к черному рынку Синдиката. Чтобы начать торговлю в этой сети, вам необходимо заполучить особый редспейс куб и изучить соответствующую технологию. Как только вы это сделаете, офицер связи Синдиката уведомит вас о предоставлении доступа.</RS_NoTechAccess>
+  <RS_Balance>Баланс: {0} редспейс кубов.</RS_Balance>
+  <RS_Buy>Купить</RS_Buy>
+  <RS_PauseActive>Пауза!</RS_PauseActive>
+  <RS_CannotBuyOnPause>Вы не сможете ничего купить, пока игра поставлена на паузу.</RS_CannotBuyOnPause>
+  <RS_NotEnoughCurrency>Недостаточно редспейс кубов.</RS_NotEnoughCurrency>
+  <RS_Close>Закрыть</RS_Close>
+  <RS_SuccessPurchase>Покупка совершена успешно. Заказ отправлен в транспортной капсуле.</RS_SuccessPurchase>
+
+  <RS_TabWeapons>Оружие</RS_TabWeapons>
+  <RS_TabGear>Снаряжение</RS_TabGear>
+  <RS_TabImplants>Импланты</RS_TabImplants>
+  <RS_TabSabotage>Саботаж</RS_TabSabotage>
+  <RS_TabSupport>Поддержка</RS_TabSupport>
+  <RS_TabChemicals>Химия</RS_TabChemicals>
+  <RS_TabResources>Ресурсы</RS_TabResources>
+  <RS_TabTrinkets>Безделушки</RS_TabTrinkets>
+  <RS_TabMisc>Разное</RS_TabMisc>
+
+</LanguageData>

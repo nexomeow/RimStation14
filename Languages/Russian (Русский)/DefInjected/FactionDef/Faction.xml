@@ -7,4 +7,9 @@
   <RS_SyndicateFaction.pawnsPlural>представители синдиката</RS_SyndicateFaction.pawnsPlural>
   <RS_SyndicateFaction.leaderTitle>офицер связи</RS_SyndicateFaction.leaderTitle>
 
+  <RS_PlayerNukeOps.label>ядерные оперативники</RS_PlayerNukeOps.label>
+  <RS_PlayerNukeOps.description>Отряд ядерных оперативников Синдиката.</RS_PlayerNukeOps.description>
+  <RS_PlayerNukeOps.pawnSingular>оперативник</RS_PlayerNukeOps.pawnSingular>
+  <RS_PlayerNukeOps.pawnsPlural>оперативники</RS_PlayerNukeOps.pawnsPlural>
+
 </LanguageData>

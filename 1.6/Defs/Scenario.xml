@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ScenarioDef ParentName="ScenarioBase">
+    <defName>RS_NukeOperatives</defName>
+    <label>The Nukies</label>
+    <description>A team of nuclear operatives ready to begin their mission.</description>
+    <scenario>
+      <summary>A nuke ops.</summary>
+      <playerFaction>
+        <factionDef>RS_PlayerNukeOps</factionDef>
+      </playerFaction>
+      <parts Inherit="False">
+        
+        <!-- Layers -->
+        <li Class="ScenPart_PlanetLayer">
+          <def>PlanetLayerFixed</def>
+          <tag>Orbit</tag>
+          <layer>Orbit</layer>
+          <settingsDef>Orbit</settingsDef>
+          <hide>true</hide>
+          <connections>
+            <Surface>
+              <zoomMode>ZoomIn</zoomMode>
+            </Surface>
+          </connections>
+        </li>
+
+        <li Class="RimStation.ScenParts.ScenPart_RS_NukeopsBrifieng">
+          <def>RS_NukiesBriefing</def>
+        </li>
+
+        <!-- Config pages -->
+        <li Class="ScenPart_ConfigPage_ConfigureStartingPawns_KindDefs">
+          <def>ConfigurePawnsKindDefs</def>
+          <pawnChoiceCount>8</pawnChoiceCount>
+          <leftBehindPawnKind>RS_Syndicate_Player_NukeOperative</leftBehindPawnKind>
+          <kindCounts>
+            <li>
+              <kindDef>RS_Syndicate_Player_NukeElite</kindDef>
+              <count>1</count>
+              <requiredAtStart>true</requiredAtStart>
+            </li>
+            <li>
+              <kindDef>RS_Syndicate_Player_NukeMedic</kindDef>
+              <count>1</count>
+              <requiredAtStart>true</requiredAtStart>
+            </li>
+            <li>
+              <kindDef>RS_Syndicate_Player_NukeOperative</kindDef>
+              <count>1</count>
+              <requiredAtStart>true</requiredAtStart>
+            </li>
+          </kindCounts>
+        </li>
+
+        <li Class="ScenPart_ForcedMap">
+          <def>ForcedMap</def>
+          <mapGenerator>RS_NukiesMap</mapGenerator>
+          <layerDef>Orbit</layerDef>
+        </li>
+
+        <!-- Player starting stuff spawn method-->
+        <li Class="ScenPart_PlayerPawnsArriveMethod">
+          <def>PlayerPawnsArriveMethod</def>
+          <method>Standing</method>
+        </li>
+
+        <li Class="ScenPart_DisableQuest">
+          <def>DisableQuest</def>
+          <questDef>MechanoidSignal</questDef>
+        </li>
+
+        <!-- Starting research -->
+        <li Class="ScenPart_StartingResearch">
+          <def>StartingResearch</def>
+          <project>BasicGravtech</project>
+        </li>
+        <li Class="ScenPart_StartingResearch">
+          <def>StartingResearch</def>
+          <project>BiofuelRefining</project>
+        </li>
+        <li Class="ScenPart_StartingResearch">
+          <def>StartingResearch</def>
+          <project>RS_BlackMarketBasics</project>
+        </li>
+
+        <!-- Player starting things -->
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>RS_RedspaceCube</thingDef>
+          <count>240</count>
+        </li>
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>MedicineIndustrial</thingDef>
+          <count>15</count>
+        </li>
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>ComponentIndustrial</thingDef>
+          <count>25</count>
+        </li>
+
+      </parts>
+    </scenario>
+  </ScenarioDef>
+
+  <ScenPartDef>
+    <defName>RS_NukiesBriefing</defName>
+    <label>nukies briefing on start</label>
+    <category>Misc</category>
+    <scenPartClass>RimStation.ScenParts.ScenPart_RS_NukeopsBrifieng</scenPartClass>
+    <maxUses>1</maxUses>
+  </ScenPartDef>
+
+  <MapGeneratorDef ParentName="SpaceMapGenerator">
+    <defName>RS_NukiesMap</defName>
+    <label>nukies map</label>
+    <genSteps>
+      <li>RS_NukiesGen</li>
+    </genSteps>
+    <validScenarioMap>true</validScenarioMap>
+  </MapGeneratorDef>
+
+  <GenStepDef>
+    <defName>RS_NukiesGen</defName>
+    <order>190</order>
+    <genStep Class="RimStation.ScenParts.GenStep_RS_NukiesMap">
+      <prefab>RS_Nukies_Map</prefab>
+      <shuttlePrefab>RS_Infiltrator</shuttlePrefab>
+    </genStep>
+  </GenStepDef>
+
+</Defs>

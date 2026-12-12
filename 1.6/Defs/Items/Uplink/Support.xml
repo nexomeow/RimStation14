@@ -3,13 +3,35 @@
 
   <!-- Category: Support -->
   <RimStation.BlackMarketShop.BlackMarketListing>
-    <defName>RS_BlackMarketList_IndustrialComponent</defName>
-    <listingName>Ящик с техническими деталями</listingName>
-    <previewDefName>RS_RedspaceCubeSpecial</previewDefName>
+    <defName>RS_BlackMarketList_SupportLoneOps</defName>
+    <listingName>Loneops support chip</listingName>
+    <previewDefName>RS_SyndicateCallChip_LoneOps</previewDefName>
     <itemDefNames>
-      <li>RS_RedspaceCubeSpecial</li>
+      <li>RS_SyndicateCallChip_LoneOps</li>
     </itemDefNames>
-    <price>8</price>
+    <price>10</price>
+    <category>Support</category>
+  </RimStation.BlackMarketShop.BlackMarketListing>
+
+  <RimStation.BlackMarketShop.BlackMarketListing>
+    <defName>RS_BlackMarketList_SupportJuggers</defName>
+    <listingName>Juggers support chip</listingName>
+    <previewDefName>RS_SyndicateCallChip_Juggers</previewDefName>
+    <itemDefNames>
+      <li>RS_SyndicateCallChip_Juggers</li>
+    </itemDefNames>
+    <price>35</price>
+    <category>Support</category>
+  </RimStation.BlackMarketShop.BlackMarketListing>
+
+  <RimStation.BlackMarketShop.BlackMarketListing>
+    <defName>RS_BlackMarketList_SupportNukeSquad</defName>
+    <listingName>Nuke squad support chip</listingName>
+    <previewDefName>RS_SyndicateCallChip_NukeSquad</previewDefName>
+    <itemDefNames>
+      <li>RS_SyndicateCallChip_NukeSquad</li>
+    </itemDefNames>
+    <price>60</price>
     <category>Support</category>
   </RimStation.BlackMarketShop.BlackMarketListing>
 

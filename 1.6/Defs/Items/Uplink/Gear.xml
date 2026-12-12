@@ -43,7 +43,7 @@
 
   <RimStation.BlackMarketShop.BlackMarketListing>
     <defName>RS_BlackMarketList_JuggerGear</defName>
-    <listingName>Juggernaut hardsuit</listingName>
+    <listingName>Cybersun's juggernaut hardsuit</listingName>
     <listingDesc>An ultra-heavily armored suit capable of withstanding even the most ferocious barrage. Unfortunately, you will move very slowly while wearing it.</listingDesc>
     <previewDefName>Apparel_SyndicateJuggerHardsuit</previewDefName>
     <itemDefNames>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <RS_Uplink>Uplink</RS_Uplink>
+  <RS_NoFactionAccess>This rim world does not have access to syndicate black market.\n\nP.S. Recreate your world if you wanna play with syndie faction and blackmarket.</RS_NoFactionAccess>
+  <RS_HostileFaction>You cannot purchase anything here, as your faction's relationship with the Syndicate has become hostile.</RS_HostileFaction>
+  <RS_NoTechAccess>You do not have access to the Syndicate black market. To start trading within this network, you need to acquire a special Redspace Cube and then research the corresponding technology. Once you have done so, the Syndicate liaison officer will notify you that access has been granted.</RS_NoTechAccess>
+  <RS_Balance>Balance: {0} redspace cubes.</RS_Balance>
+  <RS_Buy>Buy</RS_Buy>
+  <RS_PauseActive>Pause!</RS_PauseActive>
+  <RS_CannotBuyOnPause>You cannot buy anything while pause is active.</RS_CannotBuyOnPause>
+  <RS_NotEnoughCurrency>Not enough redspace cubes.</RS_NotEnoughCurrency>
+  <RS_Close>Close</RS_Close>
+  <RS_SuccessPurchase>Successfully bought. Order was sent in drop pod.</RS_SuccessPurchase>
+
+  <RS_TabWeapons>Weapons</RS_TabWeapons>
+  <RS_TabGear>Equipment</RS_TabGear>
+  <RS_TabImplants>Implants</RS_TabImplants>
+  <RS_TabSabotage>Sabotage</RS_TabSabotage>
+  <RS_TabSupport>Support</RS_TabSupport>
+  <RS_TabChemicals>Chemicals</RS_TabChemicals>
+  <RS_TabResources>Resources</RS_TabResources>
+  <RS_TabTrinkets>Trinkets</RS_TabTrinkets>
+  <RS_TabMisc>Misc</RS_TabMisc>
+
+</LanguageData>

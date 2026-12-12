@@ -9,15 +9,9 @@
     <previewDefName>GoJuice</previewDefName>
     <itemDefNames>
       <li>GoJuice</li>
-      <li>GoJuice</li>
-      <li>GoJuice</li>
-      <li>GoJuice</li>
-      <li>GoJuice</li>
-      <li>GoJuice</li>
-      <li>GoJuice</li>
-      <li>GoJuice</li>
     </itemDefNames>
     <price>12</price>
+    <count>8</count>
     <category>Chemicals</category>
   </RimStation.BlackMarketShop.BlackMarketListing>
 

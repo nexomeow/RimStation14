@@ -15,12 +15,13 @@ namespace RimStation.BlackMarketShop
         private Vector2 scrollPosition = Vector2.zero;
         private ShopTab currentTab = ShopTab.Weapons;
 
-        private struct ShopItem
+        private class ShopItem
         {
             public List<ThingDef> thingsDef;
+            public int count = 1;
             public int price;
 
-            public ShopItem(List<string> defNames, int price)
+            public ShopItem(List<string> defNames, int price, int count)
             {
                 var list = new List<ThingDef>();
                 foreach (string defName in defNames)
@@ -30,6 +31,7 @@ namespace RimStation.BlackMarketShop
 
                 thingsDef = list;
                 this.price = price;
+                this.count = count;
             }
         }
 
@@ -44,7 +46,7 @@ namespace RimStation.BlackMarketShop
         public override void DoWindowContents(Rect inRect)
         {
             Text.Font = GameFont.Medium;
-            Widgets.Label(new Rect(0f, 0f, 200f, 35f), "Uplink");
+            Widgets.Label(new Rect(0f, 0f, 200f, 35f), "RS_Uplink".Translate());
             Text.Font = GameFont.Small;
 
             var targetFaction = Find.FactionManager.AllFactions
@@ -58,7 +60,7 @@ namespace RimStation.BlackMarketShop
 
                 Text.Anchor = TextAnchor.UpperCenter;
                 Text.Font = GameFont.Medium; 
-                Widgets.Label(centerRect, "This rim world does not have access to syndicate black market.\n\nP.S. Recreate your world if you wanna play with syndie faction and blackmarket.");
+                Widgets.Label(centerRect, "RS_NoFactionAccess".Translate());
 
                 Text.Font = GameFont.Small;
                 Text.Anchor = TextAnchor.UpperLeft;
@@ -74,7 +76,7 @@ namespace RimStation.BlackMarketShop
 
                 Text.Anchor = TextAnchor.UpperCenter;
                 Text.Font = GameFont.Medium; 
-                Widgets.Label(centerRect, "You cannot purchase anything here, as your faction's relationship with the Syndicate has become hostile.");
+                Widgets.Label(centerRect, "RS_HostileFaction".Translate());
 
                 Text.Font = GameFont.Small;
                 Text.Anchor = TextAnchor.UpperLeft;
@@ -90,7 +92,7 @@ namespace RimStation.BlackMarketShop
 
                 Text.Anchor = TextAnchor.UpperCenter;
                 Text.Font = GameFont.Medium; 
-                Widgets.Label(centerRect, "You do not have access to the Syndicate black market. To start trading within this network, you need to acquire a special Redspace Cube and then research the corresponding technology. Once you have done so, the Syndicate liaison officer will notify you that access has been granted.");
+                Widgets.Label(centerRect, "RS_NoTechAccess".Translate());
 
                 Text.Font = GameFont.Small;
                 Text.Anchor = TextAnchor.UpperLeft;
@@ -98,7 +100,7 @@ namespace RimStation.BlackMarketShop
             }
 
             var playerCurrencyBalance = CountPlayerCurrency();
-            var balanceText = $"Balance: {playerCurrencyBalance} redspace cubes.";
+            string balanceText = "RS_Balance".Translate(playerCurrencyBalance);
             var balanceWidth = Text.CalcSize(balanceText).x;
             
             Widgets.Label(new Rect(inRect.width - balanceWidth - 35f, 5f, balanceWidth, 30f), balanceText);
@@ -171,23 +173,23 @@ namespace RimStation.BlackMarketShop
                 
                 var isNotPaused = !Find.TickManager.Paused;
                 
-                var buyButtonText = isNotPaused ? "Buy" : "Pause!";
+                var buyButtonText = isNotPaused ? "RS_Buy".Translate().ToString() : "RS_PauseActive".Translate().ToString();
 
                 if (Widgets.ButtonText(buttonRect, buyButtonText, active: true))
                 {
                     if (!isNotPaused)
                     {
-                        Messages.Message("You cannot buy anything while pause is active.", MessageTypeDefOf.RejectInput, false);
+                        Messages.Message("RS_CannotBuyOnPause".Translate(), MessageTypeDefOf.RejectInput, false);
                         continue; 
                     }
 
                     if (playerCurrencyBalance < item.price)
                     {
-                        Messages.Message("Not enough redspace cubes.", MessageTypeDefOf.RejectInput, false);
+                        Messages.Message("RS_NotEnoughCurrency".Translate(), MessageTypeDefOf.RejectInput, false);
                         continue; 
                     }
 
-                    var legacyItem = new ShopItem(item.itemDefNames, item.price);
+                    var legacyItem = new ShopItem(item.itemDefNames, item.price, item.count);
                     TryPurchaseItem(legacyItem);
                 }
 
@@ -197,7 +199,7 @@ namespace RimStation.BlackMarketShop
             Widgets.EndScrollView();
 
             var closeButtonRect = new Rect(inRect.width / 2f - 60f, inRect.height - 40f, 120f, 30f);
-            if (Widgets.ButtonText(closeButtonRect, "Close"))
+            if (Widgets.ButtonText(closeButtonRect, "RS_Close".Translate()))
             {
                 Close();
             }
@@ -244,31 +246,34 @@ namespace RimStation.BlackMarketShop
                 leaveSlag = false
             };
 
-            foreach (var thing in item.thingsDef)
+            for (var i = 0; i < item.count; i++)
             {
-                var purchasedThing = ThingMaker.MakeThing(thing);
-                transporterInfo.innerContainer.TryAdd(purchasedThing, true);
+                foreach (var thing in item.thingsDef)
+                {
+                    var purchasedThing = ThingMaker.MakeThing(thing);
+                    transporterInfo.innerContainer.TryAdd(purchasedThing, true);
+                }
             }
-
             DropPodUtility.MakeDropPodAt(dropCell, map, transporterInfo);
 
-            Messages.Message($"Succesfuly buyed. Order was sended in drop pod.", MessageTypeDefOf.PositiveEvent);
+            Messages.Message("RS_SuccessPurchase".Translate(), MessageTypeDefOf.PositiveEvent);
         }
 
         private string GetTabLabel(ShopTab tab)
         {
             switch (tab)
             {
-                case ShopTab.Weapons: return "Weapons";
-                case ShopTab.Gear: return "Equipment";
-                case ShopTab.Implants: return "Implants";
-                case ShopTab.Sabotage: return "Sabotage";
-                case ShopTab.Support: return "Support";
-                case ShopTab.Chemicals: return "Chemicals";
-                case ShopTab.Resources: return "Resources";
-                case ShopTab.Trinkets: return "Trinkets";
-                case ShopTab.Misc: return "Misc";
-                default: return tab.ToString();
+                case ShopTab.Weapons: return "RS_TabWeapons".Translate();
+                case ShopTab.Gear: return "RS_TabGear".Translate();
+                case ShopTab.Implants: return "RS_TabImplants".Translate();
+                case ShopTab.Sabotage: return "RS_TabSabotage".Translate();
+                case ShopTab.Support: return "RS_TabSupport".Translate();
+                case ShopTab.Chemicals: return "RS_TabChemicals".Translate();
+                case ShopTab.Resources: return "RS_TabResources".Translate();
+                case ShopTab.Trinkets: return "RS_TabTrinkets".Translate();
+                case ShopTab.Misc: return "RS_TabMisc".Translate();
+                default: 
+                    return tab.ToString();
             }
         }
     }

@@ -4,13 +4,100 @@
   <!-- Category: Implants -->
   <RimStation.BlackMarketShop.BlackMarketListing>
     <defName>RS_BlackMarketList_BionicEye</defName>
-    <listingName>Незаконный глазной киберимплант</listingName>
-    <previewDefName>RS_RedspaceCubeSpecial</previewDefName>
+    <listingName>Bionic eye</listingName>
+    <previewDefName>BionicEye</previewDefName>
     <itemDefNames>
-      <li>RS_RedspaceCubeSpecial</li>
+      <li>BionicEye</li>
     </itemDefNames>
-    <price>30</price>
-    <count>1</count>
+    <price>20</price>
+    <category>Implants</category>
+  </RimStation.BlackMarketShop.BlackMarketListing>
+
+  <RimStation.BlackMarketShop.BlackMarketListing>
+    <defName>RS_BlackMarketList_BionicArm</defName>
+    <listingName>Bionic arm</listingName>
+    <previewDefName>BionicArm</previewDefName>
+    <itemDefNames>
+      <li>BionicArm</li>
+    </itemDefNames>
+    <price>20</price>
+    <category>Implants</category>
+  </RimStation.BlackMarketShop.BlackMarketListing>
+
+  <RimStation.BlackMarketShop.BlackMarketListing>
+    <defName>RS_BlackMarketList_BionicLeg</defName>
+    <listingName>Bionic leg</listingName>
+    <previewDefName>BionicLeg</previewDefName>
+    <itemDefNames>
+      <li>BionicLeg</li>
+    </itemDefNames>
+    <price>20</price>
+    <category>Implants</category>
+  </RimStation.BlackMarketShop.BlackMarketListing>
+
+  <RimStation.BlackMarketShop.BlackMarketListing>
+    <defName>RS_BlackMarketList_BionicEar</defName>
+    <listingName>Bionic ear</listingName>
+    <previewDefName>BionicEar</previewDefName>
+    <itemDefNames>
+      <li>BionicEar</li>
+    </itemDefNames>
+    <price>20</price>
+    <category>Implants</category>
+  </RimStation.BlackMarketShop.BlackMarketListing>
+
+  <RimStation.BlackMarketShop.BlackMarketListing>
+    <defName>RS_BlackMarketList_BionicHeart</defName>
+    <listingName>Bionic heart</listingName>
+    <previewDefName>BionicHeart</previewDefName>
+    <itemDefNames>
+      <li>BionicHeart</li>
+    </itemDefNames>
+    <price>20</price>
+    <category>Implants</category>
+  </RimStation.BlackMarketShop.BlackMarketListing>
+
+  <RimStation.BlackMarketShop.BlackMarketListing>
+    <defName>RS_BlackMarketList_BionicJaw</defName>
+    <listingName>Bionic jaw</listingName>
+    <previewDefName>BionicJaw</previewDefName>
+    <itemDefNames>
+      <li>BionicJaw</li>
+    </itemDefNames>
+    <price>20</price>
+    <category>Implants</category>
+  </RimStation.BlackMarketShop.BlackMarketListing>
+
+  <RimStation.BlackMarketShop.BlackMarketListing>
+    <defName>RS_BlackMarketList_BionicSpine</defName>
+    <listingName>Bionic spine</listingName>
+    <previewDefName>BionicSpine</previewDefName>
+    <itemDefNames>
+      <li>BionicSpine</li>
+    </itemDefNames>
+    <price>20</price>
+    <category>Implants</category>
+  </RimStation.BlackMarketShop.BlackMarketListing>
+
+  <RimStation.BlackMarketShop.BlackMarketListing>
+    <defName>RS_BlackMarketList_BionicStomach</defName>
+    <listingName>Bionic stomach</listingName>
+    <previewDefName>BionicStomach</previewDefName>
+    <itemDefNames>
+      <li>BionicStomach</li>
+    </itemDefNames>
+    <price>20</price>
+    <category>Implants</category>
+  </RimStation.BlackMarketShop.BlackMarketListing>
+
+  <RimStation.BlackMarketShop.BlackMarketListing>
+    <defName>RS_BlackMarketList_BionicTongue</defName>
+    <listingName>Bionic tongue</listingName>
+    <previewDefName>BionicTongue</previewDefName>
+    <itemDefNames>
+      <li>BionicTongue</li>
+    </itemDefNames>
+    <price>20</price>
     <category>Implants</category>
   </RimStation.BlackMarketShop.BlackMarketListing>
 

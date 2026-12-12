@@ -3,14 +3,13 @@
 
   <!-- Category: Misc -->
   <RimStation.BlackMarketShop.BlackMarketListing>
-    <defName>RS_BlackMarketList_GlitterWorldMedicine</defName>
-    <listingName>Контрабандный медицинский кейс</listingName>
+    <defName>RS_BlackMarketList_RedspaceCubeSpecial</defName>
+    <listingName>Unusual redspace cube</listingName>
     <previewDefName>RS_RedspaceCubeSpecial</previewDefName>
     <itemDefNames>
       <li>RS_RedspaceCubeSpecial</li>
     </itemDefNames>
-    <price>4</price> <!-- ТВОЕ НОВОЕ ПОЛЕ -->
-    <count>5</count>
+    <price>30</price>
     <category>Misc</category>
   </RimStation.BlackMarketShop.BlackMarketListing>
 

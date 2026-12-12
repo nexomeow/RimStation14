@@ -13,12 +13,8 @@
     <canStageAttacks>true</canStageAttacks>
     
     <leaderTitle>liaison officer</leaderTitle>
-    <royalTitleInheritanceWorkerClass>RoyalTitleInheritanceWorker</royalTitleInheritanceWorkerClass>
-    <fixedLeaderKinds>
-      <li>Empire_Royal_Stellarch</li>
-    </fixedLeaderKinds>
 
-    <factionIconPath>World/Syndiecat</factionIconPath>
+    <factionIconPath>World/Syndicat</factionIconPath>
     <techLevel>Spacer</techLevel>
     <factionNameMaker>RS_Namer_SyndicateFactionName</factionNameMaker>
     <settlementNameMaker>NamerSettlementOutlander</settlementNameMaker>

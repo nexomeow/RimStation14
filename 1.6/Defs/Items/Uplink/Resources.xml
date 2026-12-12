@@ -2,102 +2,38 @@
 <Defs>
 
   <!-- Category: Resources -->
+
+  <RimStation.BlackMarketShop.BlackMarketListing>
+    <defName>RS_BlackMarketList_ComponentIndustrial</defName>
+    <listingName>Components</listingName>
+    <previewDefName>ComponentIndustrial</previewDefName>
+    <itemDefNames>
+      <li>ComponentIndustrial</li>
+    </itemDefNames>
+    <price>8</price>
+    <count>5</count>
+    <category>Resources</category>
+  </RimStation.BlackMarketShop.BlackMarketListing>
+
+  <RimStation.BlackMarketShop.BlackMarketListing>
+    <defName>RS_BlackMarketList_Steel</defName>
+    <previewDefName>Steel</previewDefName>
+    <itemDefNames>
+      <li>Steel</li>
+    </itemDefNames>
+    <price>15</price>
+    <count>500</count>
+    <category>Resources</category>
+  </RimStation.BlackMarketShop.BlackMarketListing>
+
   <RimStation.BlackMarketShop.BlackMarketListing>
     <defName>RS_BlackMarketList_Plasteel</defName>
     <previewDefName>Plasteel</previewDefName>
     <itemDefNames>
       <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
-      <li>Plasteel</li>
     </itemDefNames>
     <price>20</price>
+    <count>100</count>
     <category>Resources</category>
   </RimStation.BlackMarketShop.BlackMarketListing>
 

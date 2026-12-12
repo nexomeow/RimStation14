@@ -3,13 +3,14 @@
 
   <!-- Category: Trinkets -->
   <RimStation.BlackMarketShop.BlackMarketListing>
-    <defName>RS_BlackMarketList_Gold</defName>
-    <listingName>Контрабандные золотые слитки</listingName>
+    <defName>RS_BlackMarketList_PlaceholderTrinkets</defName>
+    <listingName>Placeholder</listingName>
     <previewDefName>RS_RedspaceCubeSpecial</previewDefName>
     <itemDefNames>
-      <li>RS_RedspaceCubeSpecial</li>
+      <li>Steel</li>
     </itemDefNames>
-    <price>10</price>
+    <price>1</price>
+    <count>1</count>
     <category>Trinkets</category>
   </RimStation.BlackMarketShop.BlackMarketListing>
 

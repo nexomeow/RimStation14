@@ -7,16 +7,16 @@
   <RS_BlackMarketList_GoJuice.listingDesc>Армейский комплект стимуляторов Синдиката, содержащий 8 единиц Го-Сока.</RS_BlackMarketList_GoJuice.listingDesc>
 
   <!-- Gear -->
-  <RS_BlackMarketList_Blood-RedGear.listingName>Штурмовой хардсьют</RS_BlackMarketList_Blood-RedGear.listingName>
+  <RS_BlackMarketList_Blood-RedGear.listingName>Штурмовой скафандр</RS_BlackMarketList_Blood-RedGear.listingName>
   <RS_BlackMarketList_Blood-RedGear.listingDesc>Визитная карточка мародёров Горлекса: мгновенно узнаваемый кроваво-красный скафандр. Костюм столь же зловещий, как и те, кто его носит.</RS_BlackMarketList_Blood-RedGear.listingDesc>
 
-  <RS_BlackMarketList_MedicGear.listingName>Медицинский хардсьют</RS_BlackMarketList_MedicGear.listingName>
+  <RS_BlackMarketList_MedicGear.listingName>Медицинский скафандр</RS_BlackMarketList_MedicGear.listingName>
   <RS_BlackMarketList_MedicGear.listingDesc>Классический кроваво-красный скафандр мародёров Горлекса, модифицированный под нужды полевых медиков Синдиката.</RS_BlackMarketList_MedicGear.listingDesc>
 
-  <RS_BlackMarketList_EliteGear.listingName>Элитный хардсьют</RS_BlackMarketList_EliteGear.listingName>
+  <RS_BlackMarketList_EliteGear.listingName>Элитный скафандр</RS_BlackMarketList_EliteGear.listingName>
   <RS_BlackMarketList_EliteGear.listingDesc>Модифицированная версия штурмового скафандра для высшего командного состава. Выглядит особенно эффектно в комплекте с дальнобойной винтовкой «Эсток».</RS_BlackMarketList_EliteGear.listingDesc>
 
-  <RS_BlackMarketList_JuggerGear.listingName>Скафандр «Джаггернаут»</RS_BlackMarketList_JuggerGear.listingName>
+  <RS_BlackMarketList_JuggerGear.listingName>Скафандр джаггернаута Кибирсан</RS_BlackMarketList_JuggerGear.listingName>
   <RS_BlackMarketList_JuggerGear.listingDesc>Сверхтяжёлый бронекостюм, способный выдержать даже самый яростный шквальный огонь. К сожалению, передвигаться в нём придётся крайне медленно.</RS_BlackMarketList_JuggerGear.listingDesc>
 
   <!-- Implants -->
@@ -32,8 +32,8 @@
   <RS_BlackMarketList_Plasteel.listingDesc>Оптовая поставка лёгкого и сверхпрочного хай-тек материала, необходимого для сборки продвинутого снаряжения Синдиката.</RS_BlackMarketList_Plasteel.listingDesc>
 
   <!-- Sabotage -->
-  <RS_BlackMarketList_BiocodeUnlocker.listingName>Комплект деблокаторов биокода</RS_BlackMarketList_BiocodeUnlocker.listingName>
-  <RS_BlackMarketList_BiocodeUnlocker.listingDesc>Набор специализированных хакерских устройств для взлома персонального кодирования оружия. Содержит три деблокатора. Помните, что кустарный обход защиты не гарантирует успех.</RS_BlackMarketList_BiocodeUnlocker.listingDesc>
+  <RS_BlackMarketList_BiocodeUnlocker.listingName>Комплект анлокеров</RS_BlackMarketList_BiocodeUnlocker.listingName>
+  <RS_BlackMarketList_BiocodeUnlocker.listingDesc>Набор специализированных хакерских устройств для взлома персонального кодирования оружия. Содержит три анлокера. Помните, что кустарный обход защиты не гарантирует успех.</RS_BlackMarketList_BiocodeUnlocker.listingDesc>
 
   <!-- Support -->
   <RS_BlackMarketList_IndustrialComponent.listingName>Промышленные компоненты</RS_BlackMarketList_IndustrialComponent.listingName>

@@ -9,10 +9,10 @@
     <previewDefName>RS_BiocodeUnlocker</previewDefName>
     <itemDefNames>
       <li>RS_BiocodeUnlocker</li>
-      <li>RS_BiocodeUnlocker</li>
-      <li>RS_BiocodeUnlocker</li>
     </itemDefNames>
     <price>25</price>
+    <count>3</count>
     <category>Sabotage</category>
   </RimStation.BlackMarketShop.BlackMarketListing>
+
 </Defs>

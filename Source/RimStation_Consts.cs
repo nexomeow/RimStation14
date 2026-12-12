@@ -13,7 +13,7 @@ namespace RimStation.Consts
         public const string TechId = "RS_BlackMarketBasics";
 
         /// <summary>
-        /// Black market money
+        /// Syndicate faction
         /// </summary>
         public const string FactionId = "RS_SyndicateFaction";
     }

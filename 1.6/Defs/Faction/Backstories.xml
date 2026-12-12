@@ -18,9 +18,6 @@
     <titleShort>agent</titleShort>
     <description>[PAWN_nameDef] is syndicate agent.</description>
     <slot>Adulthood</slot>
-    <workDisables>
-      <li>ManualDumb</li>
-    </workDisables>
     <skillGains>
       <Shooting>5</Shooting>
       <Melee>5</Melee>
@@ -39,9 +36,6 @@
     <titleShort>operator</titleShort>
     <description>[PAWN_nameDef] is nuke operative.</description>
     <slot>Adulthood</slot>
-    <workDisables>
-      <li>ManualDumb</li>
-    </workDisables>
     <skillGains>
       <Shooting>5</Shooting>
       <Melee>5</Melee>

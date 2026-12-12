@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <PawnKindDef Name="RS_PlayerSyndicateBase" Abstract="True">
+    <race>Human</race>
+    <defaultFactionDef>RS_PlayerNukeOps</defaultFactionDef>
+    <maxGenerationAge>45</maxGenerationAge>
+    <initialWillRange>2~4</initialWillRange>
+    <initialResistanceRange>10~15</initialResistanceRange>
+    <backstoryCryptosleepCommonality>0.08</backstoryCryptosleepCommonality>
+    <backstoryFiltersOverride>
+      <li>
+        <categories>
+          <li>RS_SyndiecateFighter</li>
+        </categories>
+      </li>
+    </backstoryFiltersOverride>
+    <styleItemTags>
+      <li>
+        <tag>Soldier</tag>
+        <baseWeight>1</baseWeight>
+        <weightFactor>1</weightFactor>
+      </li>
+    </styleItemTags>
+    <chemicalAddictionChance>0</chemicalAddictionChance>
+    <nameMaker>RS_SyndicateOperativeNameMaker</nameMaker>
+    <nameMakerFemale>RS_SyndicateOperativeNameMaker</nameMakerFemale>
+    <invNutrition>2.55</invNutrition>
+    <itemQuality>Normal</itemQuality>
+    <weaponMoney>400~1400</weaponMoney>
+    <weaponTags>
+      <li>RS_SyndicateWeaponViper</li>
+    </weaponTags>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <apparelMoney>15000~15000</apparelMoney>
+    <apparelTags>
+      <li>RS_SyndicateGear</li>
+    </apparelTags>
+    <apparelRequired>
+      <li>Apparel_CollarShirt</li>
+      <li>Apparel_Pants</li>
+    </apparelRequired>
+    <specificApparelRequirements>
+      <li>
+        <bodyPartGroup>Torso</bodyPartGroup>
+        <apparelLayer>OnSkin</apparelLayer>
+        <stuff>DevilstrandCloth</stuff>
+      </li>
+      <li>
+        <bodyPartGroup>Legs</bodyPartGroup>
+        <apparelLayer>OnSkin</apparelLayer>
+        <stuff>DevilstrandCloth</stuff>
+      </li>
+    </specificApparelRequirements>
+    <biocodeWeaponChance>0</biocodeWeaponChance>
+    <disallowedTraits>
+      <li>Delicate</li>
+      <li>Wimp</li>
+      <li>Brawler</li>
+      <li>BodyPurist</li>
+    </disallowedTraits>
+    <xenotypeSet>
+      <xenotypeChances>
+        <Neanderthal MayRequire="Ludeon.RimWorld.Biotech">0.2</Neanderthal>
+        <Hussar MayRequire="Ludeon.RimWorld.Biotech">0.2</Hussar>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="RS_PlayerSyndicateBase">
+    <defName>RS_Syndicate_Player_NukeElite</defName>
+    <label>nuke operative commander</label>
+    <combatPower>200</combatPower>
+    <nameMaker>RS_SyndicateCommanderNameMaker</nameMaker>
+    <nameMakerFemale>RS_SyndicateCommanderNameMaker</nameMakerFemale>
+    <apparelRequired>
+      <li>Apparel_SyndicateEliteHelmet</li>
+      <li>Apparel_SyndicateEliteHardsuit</li>
+    </apparelRequired>
+    <skills>
+      <li>
+        <skill>Shooting</skill>
+        <range>8~12</range>
+      </li>
+      <li>
+        <skill>Melee</skill>
+        <range>6~10</range>
+      </li>
+      <li>
+        <skill>Social</skill>
+        <range>8~12</range>
+      </li>
+      <li>
+        <skill>Intellectual</skill>
+        <range>6~10</range>
+      </li>
+    </skills>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="RS_PlayerSyndicateBase">
+    <defName>RS_Syndicate_Player_NukeMedic</defName>
+    <label>nuke operative medic</label>
+    <combatPower>150</combatPower>
+    <apparelRequired>
+      <li>Apparel_SyndicateMedicHelmet</li>
+      <li>Apparel_SyndicateMedicHardsuit</li>
+    </apparelRequired>
+    <skills>
+      <li>
+        <skill>Shooting</skill>
+        <range>4~7</range>
+      </li>
+      <li>
+        <skill>Medicine</skill>
+        <range>12~16</range>
+      </li>
+      <li>
+        <skill>Intellectual</skill>
+        <range>5~9</range>
+      </li>
+    </skills>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="RS_PlayerSyndicateBase">
+    <defName>RS_Syndicate_Player_NukeOperative</defName>
+    <label>nuke operative</label>
+    <combatPower>150</combatPower>
+    <apparelRequired>
+      <li>Apparel_Blood-RedHelmet</li>
+      <li>Apparel_Blood-RedHardsuit</li>
+    </apparelRequired>
+    <skills>
+      <li>
+        <skill>Shooting</skill>
+        <range>8~12</range>
+      </li>
+      <li>
+        <skill>Melee</skill>
+        <range>6~10</range>
+      </li>
+      <li>
+        <skill>Construction</skill>
+        <range>5~9</range>
+      </li>
+    </skills>
+  </PawnKindDef>
+
+</Defs>
