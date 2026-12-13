@@ -85,6 +85,15 @@
           <project>RS_BlackMarketBasics</project>
         </li>
 
+			<li Class="VEF.Factions.ScenPart_ForcedFactionGoodwill">
+				<factionDef>RS_SyndicateFaction</factionDef>
+				<affectHiddenFactions>True</affectHiddenFactions>
+				<affectStartingGoodwill>True</affectStartingGoodwill>
+				<startingGoodwillRange>50</startingGoodwillRange>
+				<affectNaturalGoodwill>True</affectNaturalGoodwill>
+				<def>VFEC_ForcedFactionGoodwill</def>
+			</li>
+
         <!-- Player starting things -->
         <li Class="ScenPart_StartingThing_Defined">
           <def>StartingThing_Defined</def>

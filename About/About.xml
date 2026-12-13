@@ -15,6 +15,11 @@ P.S. The mod is in the early stages of development and currently focuses on the 
   </description>
   <modDependencies>
     <li>
+      <packageId>OskarPotocki.VanillaFactionsExpanded.Core</packageId>
+      <displayName>Vanilla Expanded Framework</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2023507013</steamWorkshopUrl>
+    </li>
+    <li>
       <packageId>Xenon.ss14onrim</packageId>
       <displayName>Space Station 14 on a rim</displayName>
       <steamWorkshopUrl>steam://url/CommunityFilePage/3568177493</steamWorkshopUrl> 

@@ -21,7 +21,7 @@
         </categories>
       </li>
     </backstoryFilters>
-    <factionIconPath>World/WorldObjects/Expanding/Town</factionIconPath>
+    <factionIconPath>World/Syndicate</factionIconPath>
     <startingResearchTags>
       <li>ClassicStart</li>
     </startingResearchTags>
@@ -32,6 +32,7 @@
     <apparelStuffFilter>
       <thingDefs>
         <li>Cloth</li>
+        <li>DevilstrandCloth</li>
       </thingDefs>
     </apparelStuffFilter>
   </FactionDef>

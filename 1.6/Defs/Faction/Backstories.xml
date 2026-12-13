@@ -12,7 +12,7 @@
     </spawnCategories>
   </BackstoryDef>
 
-  <BackstoryDef>
+<BackstoryDef>
     <defName>RS_SyndicateAgent1</defName>
     <title>syndicate agent</title>
     <titleShort>agent</titleShort>
@@ -21,7 +21,16 @@
     <skillGains>
       <Shooting>5</Shooting>
       <Melee>5</Melee>
+      <Construction>4</Construction>
+      <Mining>4</Mining>
+      <Cooking>4</Cooking>
+      <Plants>4</Plants>
+      <Animals>4</Animals>
+      <Crafting>4</Crafting>
+      <Artistic>4</Artistic>
       <Medicine>4</Medicine>
+      <Social>5</Social>
+      <Intellectual>5</Intellectual>
     </skillGains>
     <spawnCategories>
       <li>RS_SyndiecateTraitor</li>
@@ -39,7 +48,16 @@
     <skillGains>
       <Shooting>5</Shooting>
       <Melee>5</Melee>
+      <Construction>5</Construction>
+      <Mining>4</Mining>
+      <Cooking>4</Cooking>
+      <Plants>4</Plants>
+      <Animals>4</Animals>
+      <Crafting>5</Crafting>
+      <Artistic>4</Artistic>
       <Medicine>4</Medicine>
+      <Social>4</Social>
+      <Intellectual>4</Intellectual>
     </skillGains>
     <spawnCategories>
       <li>RS_SyndiecateFighter</li>
