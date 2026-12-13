@@ -43,4 +43,31 @@
     </value>
   </Operation>
 
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Apparel_Blood-RedHardsuit"]</xpath>
+    <value>
+      <equippedStatOffsets>
+        <Flammability>-1.0</Flammability>
+      </equippedStatOffsets>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Apparel_SyndicateMedicHardsuit"]</xpath>
+    <value>
+      <equippedStatOffsets>
+        <Flammability>-1.0</Flammability>
+      </equippedStatOffsets>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Apparel_SyndicateEliteHardsuit"]</xpath>
+    <value>
+      <equippedStatOffsets>
+        <Flammability>-1.0</Flammability>
+      </equippedStatOffsets>
+    </value>
+  </Operation>
+
 </Patch>

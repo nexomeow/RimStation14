@@ -47,6 +47,7 @@
       <DevilstrandCloth>85</DevilstrandCloth>
     </costList>
     <equippedStatOffsets>
+      <Flammability>-1.0</Flammability>
       <ShootingAccuracyPawn>0.1</ShootingAccuracyPawn>
       <VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.69</VacuumResistance>
     </equippedStatOffsets>
